@@ -1,0 +1,5 @@
+# Ignore Python virtual environments
+ml_models/**/venv*/
+ml_models/**/ml-venv-tf/
+*.pyc
+__pycache__/
